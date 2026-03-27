@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/campaign-detail.css">
+    <script src="../JS/campaign-detail.js" defer></script>
+</head>
+<body>
+    <nav>
+        <a href="home.html" class="logo">
+            <span class="heart">♥</span>
+            <span >want <span class="logotext">Fund</span></span>
+        </a>
+        <div class="nav-links">
+            <a href="home.html">Explore</a>
+            <a href="">My Campaigns</a>
+            <a href="">My Pledges</a>
+            <a href="">Admin</a>
+        </div>
+        <div class="nav-actions">
+            <a href="./login.html" class="btn-login">Log In</a>
+            <a href="./signup.html" class="btn-signup">Sign Up</a>
+        </div>
+    </nav>
+
+     <a class="back-link" id="backLink" href="./home.html">← Back to Campaigns</a>
+
+      <div class="page-wrap">
+    <div class="two-col">
+
+     
+      <div>
+        <div class="detail-img">
+          <img id="campImg" src="" alt="">
+          <span class="detail-badge" id="campCategory"></span>
+        </div>
+        <h1 class="detail-title" id="campTitle"></h1>
+        <p class="detail-tagline" id="campDesc"></p>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <div class="stat-label" style="color:#1a8a4a">📈 Pledged</div>
+            <div class="stat-value" id="statPledged"></div>
+            <div class="stat-sub"  id="statGoalSub"></div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label" style="color:#3b82f6">🎯 Progress</div>
+            <div class="stat-value" id="statPct"></div>
+            <div class="stat-sub">funded</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label" style="color:#ea580c">⏰ Time Left</div>
+            <div class="stat-value" id="statDays"></div>
+            <div class="stat-sub">days to go</div>
+          </div>
+        </div>
+
+        <div class="about-box">
+          <h3>About this campaign</h3>
+          <p id="campFullDesc"></p>
+        </div>
+      </div>
+
+     
+      <div>
+        <div class="sidebar-card">
+          <div class="fund-top">
+            <div class="fund-amount" id="sidePledged"></div>
+            <div class="fund-pct"    id="sidePct"></div>
+          </div>
+          <div class="fund-goal" id="sideGoal"></div>
+          <div class="fund-bar"><div class="fund-fill" id="sideFill"></div></div>
+          <div class="fund-meta">
+            <span>📅 Deadline: <span id="sideDeadline"></span></span>
+            <span>⏰ <span id="sideDays"></span> days remaining</span>
+            <span>♥ Created by <span id="sideCreator"></span></span>
+          </div>
+
+          <button class="btn-support" id="supportBtn">Support this Campaign</button>
+          <p class="login-hint" id="loginHint"></p>
+
+          <div class="creator-section">
+            <h4>Campaign Creator</h4>
+            <p id="creatorName"></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>

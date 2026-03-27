@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/admin-campaigns.css">
+    <script src="../JS/admin-campaigns.js" defer ></script>
+</head>
+<body>
+    <div class="admin-layout">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="sidebar-logo">
+        <a class="logo" href="../home/index.html">
+          <span class="heart">♥</span>
+          want<span class="green">Fund</span>
+        </a>
+        <div class="sidebar-sub">Admin Panel</div>
+      </div>
+      <a class="sidebar-link" href="admin-users.html">👤 Manage Users</a>
+      <a class="sidebar-link active" href="admin-campaigns.html">📋 Manage Campaigns</a>
+      <a class="sidebar-link" href="home.html">🏷 Explore All Campaigns</a>
+      <div class="sidebar-bottom">
+        <a class="sidebar-link danger" href="#" onclick="logout()">→ Log Out</a>
+        <a class="sidebar-link" href="./home.html">← Back to Site</a>
+      </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main-content">
+      <h1 class="page-title">Manage Campaigns</h1>
+      <p class="page-sub">Review, approve, or reject campaigns</p>
+
+      <div class="table-card">
+        <div class="table-top">
+          <span class="table-top-title">All Campaigns (6)</span>
+          <div class="table-controls">
+            <div class="search-box">
+              <span>🔍</span>
+              <input type="text" placeholder="Search campaigns..." onkeyup="searchCampaigns(this.value)">
+            </div>
+            <select class="filter-select" onchange="filterStatus(this.value)">
+              <option value="all">All Status</option>
+              <option value="approved">Approved</option>
+              <option value="pending">Pending</option>
+              <option value="rejected">Rejected</option>
+            </select>
+          </div>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Campaign</th>
+              <th>Creator</th>
+              <th>Category</th>
+              <th>Goal / Pledged</th>
+              <th>Status</th>
+              <th style="text-align:right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="campsTableBody"></tbody>
+        </table>
+      </div>
+
+      <!-- BOTTOM STATS -->
+      <div class="stats-row">
+        <div class="mini-stat"><div class="mini-label">Pending Review</div><div class="mini-value mini-amber" id="pendingCount">0</div></div>
+        <div class="mini-stat"><div class="mini-label">Approved</div><div class="mini-value mini-green" id="approvedCount">6</div></div>
+        <div class="mini-stat"><div class="mini-label">Rejected</div><div class="mini-value mini-red" id="rejectedCount">0</div></div>
+        <div class="mini-stat"><div class="mini-label">Total Campaigns</div><div class="mini-value mini-blue">6</div></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- DELETE MODAL -->
+  <div class="modal-backdrop" id="deleteModal">
+    <div class="modal">
+      <h3>Delete Campaign</h3>
+      <p>Are you sure you want to delete this campaign? This action cannot be undone.</p>
+      <div class="modal-btns">
+        <button class="btn-cancel-modal" onclick="closeModal()">Cancel</button>
+        <button class="btn-delete-modal" onclick="confirmDelete()">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <span style="color:#1a8a4a;">✓</span>
+    <span id="toastMsg">Done</span>
+  </div>
+</body>
+</html>

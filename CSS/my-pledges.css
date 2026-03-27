@@ -1,0 +1,147 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+nav{
+    background-color: white;
+    border-bottom: 1px solid #dde8df;
+    padding: 0 32px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    z-index: 100;
+}
+.logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #111d13;
+      font-size: 18px;
+      font-weight: 600;
+}
+
+.logo .heart {
+      color: #1a8a4a;
+      font-size: 22px;
+}
+.logo .logotext {
+      color: #1a8a4a;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #111d13;
+      font-size: 15px;
+    }
+
+    .nav-links a:hover {
+      color: #1a8a4a;
+    }
+
+
+    .nav-actions {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn-login {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+      color: #111d13;
+      font-family: 'DM Sans', sans-serif;
+      text-decoration: none;
+    }
+
+    .btn-login:hover {
+      color: #1a8a4a;
+    }
+
+    .btn-signup {
+      background-color: #1a8a4a;
+      color: white;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      font-family: 'DM Sans', sans-serif;
+      text-decoration: none;
+    }
+
+    .btn-signup:hover {
+      background-color: #156639;
+    }
+.page-wrap { max-width: 800px; margin: 0 auto; padding: 40px 32px; }
+
+    .page-wrap h1 { font-size: 32px; margin-bottom: 4px; }
+    .page-wrap .sub { color: #6b7c6e; font-size: 14px; margin-bottom: 28px; }
+
+    /* SUMMARY CARD */
+    .summary-card {
+      background: linear-gradient(135deg, #e8f5ee, #f0fff4);
+      border-radius: 12px; padding: 24px 28px;
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 28px;
+    }
+
+    .summary-total { font-size: 36px; font-weight: 700; }
+    .summary-label { font-size: 13px; color: #6b7c6e; margin-bottom: 4px; }
+    .summary-count { font-size: 32px; font-weight: 700; color: #1a8a4a; }
+
+    .heart-circle {
+      width: 52px; height: 52px;
+      background: white; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; color: #1a8a4a;
+    }
+
+    /* PLEDGE ITEM */
+    .pledge-item {
+      background: white; border-radius: 12px;
+      padding: 20px 24px; margin-bottom: 12px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.07);
+      display: flex; align-items: flex-start; justify-content: space-between;
+    }
+
+    .pledge-info h3 { font-size: 16px; margin-bottom: 4px; }
+    .pledge-meta { font-size: 13px; color: #6b7c6e; display: flex; gap: 12px; }
+    .pledge-amount { color: #1a8a4a; font-weight: 600; }
+
+    .btn-view {
+      margin-top: 10px; display: inline-block;
+      padding: 5px 12px; border: 1.5px solid #dde8df;
+      border-radius: 8px; font-size: 13px; color: #111d13;
+      text-decoration: none; cursor: pointer;
+      background: none; font-family: 'DM Sans', sans-serif;
+    }
+
+    .btn-view:hover { border-color: #1a8a4a; color: #1a8a4a; }
+
+    /* BADGE */
+    .badge-green {
+      padding: 3px 10px; border-radius: 20px; font-size: 12px; font-weight: 500;
+      background-color: #e8f5ee; color: #1a8a4a;
+      white-space: nowrap;
+    }
+
+    /* THANK YOU BOX */
+    .thank-box {
+      background-color: #eff6ff; border-radius: 12px;
+      padding: 32px; text-align: center; margin-top: 24px;
+    }
+
+    .thank-box .big-heart { font-size: 40px; margin-bottom: 12px; }
+    .thank-box h3 { font-size: 20px; margin-bottom: 8px; }
+    .thank-box p { font-size: 14px; color: #6b7c6e; }

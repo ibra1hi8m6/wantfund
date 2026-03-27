@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/payment-success.css">
+    <script src="../JS/payment-success.js" defer></script>
+</head>
+<body>
+    <nav>
+        <a href="home.html" class="logo">
+            <span class="heart">♥</span>
+            <span >want <span class="logotext">Fund</span></span>
+        </a>
+        <div class="nav-links">
+            <a href="home.html">Explore</a>
+            <a href="">My Campaigns</a>
+            <a href="">My Pledges</a>
+            <a href="">Admin</a>
+        </div>
+        <div class="nav-actions">
+            <a href="./login.html" class="btn-login">Log In</a>
+            <a href="./signup.html" class="btn-signup">Sign Up</a>
+        </div>
+    </nav>
+
+
+
+    <div class="page-center">
+    <div class="success-card">
+      <div class="success-icon">✓</div>
+      <h2>Thank You for Your Support!</h2>
+      <p>Your pledge of <span class="highlight" id="pledgeDisplay">$25</span> has been successfully processed.</p>
+      <p id="campaignMsg">You've helped bring this campaign closer to its goal!</p>
+      <div class="action-row">
+        <a class="btn-outline" href="./campaign-detail.html">View Campaign</a>
+        <a class="btn-primary" href="./my-pledges.html">My Pledges</a>
+      </div>
+    </div>
+  </div>
+
+ 
+  <div class="toast" id="toast">
+    <span class="toast-icon">✓</span>
+    <span>Payment successful!</span>
+  </div>
+</body>
+</html>

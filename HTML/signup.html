@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/signup.css">
+    <script src="../JS/signup.js" defer></script>
+</head>
+<body>
+   <nav>
+        <a href="home.html" class="logo">
+            <span class="heart">♥</span>
+            <span >want <span class="logotext">Fund</span></span>
+        </a>
+        <div class="nav-links">
+            <a href="home.html">Explore</a>
+            <a href="">My Campaigns</a>
+            <a href="">My Pledges</a>
+            <a href="">Admin</a>
+        </div>
+        <div class="nav-actions">
+            <a href="./login.html" class="btn-login">Log In</a>
+            <a href="./signup.html" class="btn-signup">Sign Up</a>
+        </div>
+    </nav>
+     <div class="page-center">
+    <div class="card">
+      <div class="card-icon">♥</div>
+      <h2>Create an account</h2>
+      <p class="subtitle">Join wantFund and start supporting great ideas</p>
+
+      <div class="error-box" id="errorBox"></div>
+
+      <div class="two-col">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" id="firstName" placeholder="John">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" id="lastName" placeholder="Doe">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="phone" placeholder="+1 (555) 123-4567">
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="your@email.com">
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="password" placeholder="At least 6 characters">
+      </div>
+
+      <div class="form-group">
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword" placeholder="Re-enter your password">
+      </div>
+
+      <button class="btn-submit" onclick="doSignup()">Sign Up</button>
+
+      <div class="bottom-link">
+        Already have an account? <a href="../login/index.html">Log in</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

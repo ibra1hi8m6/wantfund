@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/admin-users.css">
+    <script src="../JS/admin-users.js"defer></script>
+</head>
+<body>
+    <div class="admin-layout">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <div class="sidebar-logo">
+        <a class="logo" href="../home/index.html">
+          <span class="heart">♥</span>
+          want<span class="green">Fund</span>
+        </a>
+        <div class="sidebar-sub">Admin Panel</div>
+      </div>
+      
+      <a class="sidebar-link active" href="#">👤 Manage Users</a>
+      <a class="sidebar-link" href="admin-campaigns.html">📋 Manage Campaigns</a>
+      <a class="sidebar-link" href="home.html">🏷 Explore All Campaigns</a>
+      <div class="sidebar-bottom">
+        <a class="sidebar-link danger" href="../home/index.html">→ Log Out</a>
+        <a class="sidebar-link" href="../home/index.html">← Back to Site</a>
+      </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main-content">
+      <h1 class="page-title">Manage Users</h1>
+      <p class="page-sub">View and manage all registered users</p>
+
+      <div class="table-card">
+        <div class="table-top">
+          <span class="table-top-title" id="usersCountLabel">All Users (4)</span>
+          <div class="search-box">
+            <span>🔍</span>
+            <input type="text" placeholder="Search users..." onkeyup="searchUsers(this.value)">
+          </div>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Contact</th>
+              
+              <th>Status</th>
+              <th style="text-align:right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="usersTableBody">
+            <!-- Rows added by JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- BOTTOM STATS -->
+      <div class="stats-row">
+        <div class="mini-stat">
+          <div class="mini-label">Active Users</div>
+          <div class="mini-value mini-green" id="activeCount">3</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-label">Banned Users</div>
+          <div class="mini-value mini-red" id="bannedCount">1</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-label">Total Users</div>
+          <span class="mini-value mini-blue" id="totalUsersCount">4</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <span style="color:#1a8a4a;">✓</span>
+    <span id="toastMsg">Done</span>
+  </div>
+</body>
+</html>
