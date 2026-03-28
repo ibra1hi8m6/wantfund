@@ -16,7 +16,7 @@ body {
   min-height: 100vh;
 }
 
-/* SIDEBAR */
+
 .sidebar {
   background: white;
   border-right: 1px solid #dde8df;
@@ -38,7 +38,6 @@ body {
   text-decoration: none;
   color: #111d13;
   font-size: 18px;
-  font-weight: 600;
 }
 
 .logo .heart {
@@ -65,8 +64,6 @@ body {
   font-size: 14px;
   color: #6b7c6e;
   text-decoration: none;
-  margin-bottom: 4px;
-  transition: all 0.15s;
 }
 
 .sidebar-link:hover {
@@ -77,7 +74,6 @@ body {
 .sidebar-link.active {
   background-color: #e8f5ee;
   color: #1a8a4a;
-  font-weight: 500;
 }
 
 .sidebar-link.danger {
@@ -94,7 +90,7 @@ body {
   border-top: 1px solid #dde8df;
 }
 
-/* MAIN */
+
 .main-content {
   padding: 36px 40px;
   background: #f4f6f4;
@@ -111,12 +107,11 @@ body {
   margin-bottom: 28px;
 }
 
-/* TABLE CARD */
+
 .table-card {
   background: white;
   border-radius: 12px;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
-  overflow: hidden;
   margin-bottom: 24px;
 }
 
@@ -131,7 +126,7 @@ body {
 
 .table-top-title {
   font-size: 15px;
-  font-weight: 600;
+  
 }
 
 .table-controls {
@@ -152,10 +147,7 @@ body {
 .search-box input {
   border: none;
   background: transparent;
-  outline: none;
   font-size: 13px;
-  font-family: 'DM Sans', sans-serif;
-  width: 180px;
 }
 
 select.filter-select {
@@ -164,8 +156,6 @@ select.filter-select {
   border-radius: 8px;
   font-size: 13px;
   background: white;
-  font-family: 'DM Sans', sans-serif;
-  outline: none;
   cursor: pointer;
 }
 
@@ -178,7 +168,6 @@ th {
   padding: 12px 20px;
   text-align: left;
   font-size: 13px;
-  font-weight: 500;
   color: #6b7c6e;
   border-bottom: 1px solid #dde8df;
   background: #f4f6f4;
@@ -188,29 +177,16 @@ td {
   padding: 14px 20px;
   font-size: 14px;
   border-bottom: 1px solid #dde8df;
-  vertical-align: middle;
 }
 
-tr:last-child td {
-  border-bottom: none;
-}
 
-tr:hover td {
-  background: #fafafa;
-}
-
-.camp-name {
-  font-weight: 500;
-}
 
 .camp-tagline {
   font-size: 12px;
   color: #6b7c6e;
 }
 
-.goal-main {
-  font-weight: 600;
-}
+
 
 .goal-sub {
   font-size: 12px;
@@ -223,7 +199,6 @@ tr:hover td {
   padding: 3px 10px;
   border-radius: 20px;
   font-size: 12px;
-  font-weight: 500;
 }
 
 .badge-yellow {
@@ -232,7 +207,6 @@ tr:hover td {
   padding: 3px 10px;
   border-radius: 20px;
   font-size: 12px;
-  font-weight: 500;
 }
 
 .badge-red {
@@ -241,7 +215,6 @@ tr:hover td {
   padding: 3px 10px;
   border-radius: 20px;
   font-size: 12px;
-  font-weight: 500;
 }
 
 .badge-cat {
@@ -250,7 +223,6 @@ tr:hover td {
   padding: 3px 10px;
   border-radius: 20px;
   font-size: 12px;
-  font-weight: 500;
 }
 
 .action-btns {
@@ -279,7 +251,7 @@ tr:hover td {
   color: #dc2626;
 }
 
-/* BOTTOM STATS */
+
 .stats-row {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -320,7 +292,7 @@ tr:hover td {
   color: #d97706;
 }
 
-/* MODAL */
+
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -370,7 +342,6 @@ tr:hover td {
   border-radius: 8px;
   font-size: 14px;
   cursor: pointer;
-  font-family: 'DM Sans', sans-serif;
 }
 
 .btn-delete-modal {
@@ -381,7 +352,6 @@ tr:hover td {
   border-radius: 8px;
   font-size: 14px;
   cursor: pointer;
-  font-family: 'DM Sans', sans-serif;
 }
 
 .btn-delete-modal:hover {
@@ -402,7 +372,7 @@ tr:hover td {
   background-color: #166c3a;
 }
 
-/* UNAPPROVE (RED) */
+
 .btn-unapprove {
   background-color: #dc2626;
   color: white;
@@ -456,11 +426,9 @@ tr:hover td {
     flex-direction: row;
     justify-content: space-around;
     align-items: center;
-    
     position: sticky;
     top: 0;
     z-index: 100;
-
     border-right: none;
     border-bottom: 1px solid #dde8df;
     padding: 10px;

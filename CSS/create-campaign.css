@@ -23,7 +23,6 @@ nav {
     text-decoration: none;
     color: #111d13;
     font-size: 18px;
-    font-weight: 600;
 }
 
 .logo .heart {
@@ -63,7 +62,6 @@ nav {
     cursor: pointer;
     font-size: 15px;
     color: #111d13;
-    font-family: 'DM Sans', sans-serif;
     text-decoration: none;
 }
 
@@ -79,7 +77,6 @@ nav {
     border-radius: 8px;
     font-size: 14px;
     cursor: pointer;
-    font-family: 'DM Sans', sans-serif;
     text-decoration: none;
 }
 
@@ -94,9 +91,7 @@ nav {
     padding: 8px 18px;
     border-radius: 8px;
     font-size: 14px;
-    font-weight: 500;
     cursor: pointer;
-    font-family: 'DM Sans', sans-serif;
     text-decoration: none;
 }
 
@@ -104,7 +99,7 @@ nav {
     background-color: #156639;
 }
 
-/* BACK */
+
 .back-link {
     display: inline-flex;
     align-items: center;
@@ -119,7 +114,7 @@ nav {
     color: #1a8a4a;
 }
 
-/* PAGE */
+
 .page-wrap {
     max-width: 700px;
     margin: 0 auto;
@@ -144,7 +139,7 @@ nav {
     margin-bottom: 28px;
 }
 
-/* FORM ELEMENTS */
+
 .form-group {
     margin-bottom: 16px;
 }
@@ -152,7 +147,6 @@ nav {
 .form-group label {
     display: block;
     font-size: 13px;
-    font-weight: 500;
     margin-bottom: 6px;
 }
 
@@ -163,7 +157,6 @@ nav {
     padding: 10px 14px;
     border: 1.5px solid #dde8df;
     border-radius: 8px;
-    font-family: 'DM Sans', sans-serif;
     font-size: 14px;
     background-color: #f4f6f4;
     outline: none;
@@ -188,14 +181,14 @@ nav {
     margin-top: 4px;
 }
 
-/* TWO COLUMNS */
+
 .two-col {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 12px;
 }
 
-/* DROP ZONE */
+
 .drop-zone {
     border: 2px dashed #dde8df;
     border-radius: 8px;
@@ -226,7 +219,7 @@ nav {
     margin-top: 4px;
 }
 
-/* REVIEW NOTE */
+
 .review-note {
     background-color: #f4f6f4;
     border-radius: 8px;
@@ -236,7 +229,7 @@ nav {
     margin: 20px 0;
 }
 
-/* ERROR */
+
 .error-box {
     background-color: #fee2e2;
     color: #dc2626;
@@ -247,7 +240,7 @@ nav {
     display: none;
 }
 
-/* BUTTONS */
+
 .form-actions {
     display: flex;
     gap: 12px;
@@ -257,15 +250,12 @@ nav {
     flex: 1;
     padding: 15px;
     text-align: center;
-    
     background: transparent;
     color: #fe040c;
     border: 1.5px solid #f80909;
     border-radius: 10px;
     font-size: 14px;
-    font-weight: 500;
     cursor: pointer;
-    font-family: 'DM Sans', sans-serif;
     text-decoration: none;
 }
 
@@ -279,15 +269,12 @@ nav {
     flex: 1;
     padding: 15px;
     text-align: center;
-    
     background: transparent;
     color: #2504fe;
     border: 1.5px solid #090df8;
     border-radius: 10px;
     font-size: 14px;
-    font-weight: 500;
     cursor: pointer;
-    font-family: 'DM Sans', sans-serif;
     text-decoration: none;
 }
 
@@ -304,16 +291,14 @@ nav {
     border: none;
     border-radius: 10px;
     font-size: 14px;
-    font-weight: 500;
     cursor: pointer;
-    font-family: 'DM Sans', sans-serif;
 }
 
 .btn-create:hover {
     background-color: #156639;
 }
 
-/* TOAST */
+
 .toast {
     position: fixed;
     bottom: 24px;
@@ -352,7 +337,7 @@ nav {
     }
 
     .two-col {
-        grid-template-columns: 1fr; /* stack */
+        grid-template-columns: 1fr; 
     }
    
     .form-actions {

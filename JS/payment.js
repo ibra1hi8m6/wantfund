@@ -1,3 +1,5 @@
+const BASE_URL ="http://localhost:3000";
+
 window.onload = function () {
   setupNavbar();
 };
@@ -40,7 +42,7 @@ function setupNavbar() {
   else if (role === "admin") {
     navLinks.innerHTML = `
       <a href="home.html">Explore</a>
-      <a href="#">Admin</a>
+      <a href="admin-users.html">Admin</a>
     `;
 
     navActions.innerHTML = `
@@ -57,7 +59,7 @@ function logout() {
    
    var campId = localStorage.getItem("selectedCampaignId");
 
-fetch("http://localhost:3000/campaigns/" + campId)
+fetch(`${BASE_URL}/campaigns/` + campId)
   .then(res => res.json())
   .then(camp => {
     document.getElementById("orderCampaignName").textContent = camp.title;
@@ -122,12 +124,12 @@ fetch("http://localhost:3000/campaigns/" + campId)
   }
 
   var pledge = {
-    campaignId: Number(campaignId),
+    campaignId: campaignId,
     userId: userId,
     amount: amount
   };
 
-  fetch("http://localhost:3000/pledges", {
+  fetch(`${BASE_URL}/pledges`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json"

@@ -1,3 +1,4 @@
+const BASE_URL ="http://localhost:3000";
 window.onload = function () {
   setupNavbar();
   loadMyPledges();
@@ -12,7 +13,7 @@ function loadMyPledges() {
     return;
   }
 
-  fetch("http://localhost:3000/pledges?userId=" + userId)
+  fetch(`${BASE_URL}/pledges?userId=` + userId)
     .then(res => res.json())
     .then(data => {
       showMyPledges(data);
@@ -26,7 +27,7 @@ function showMyPledges(pledges) {
   container.innerHTML = "";
 
   var totalAmount = 0;
-  var campaignsSet = new Set(); // to count unique campaigns
+  var campaignsSet = new Set(); 
 
   if (pledges.length === 0) {
     container.innerHTML = "<p>You have no pledges yet</p>";
@@ -37,8 +38,8 @@ function showMyPledges(pledges) {
     totalAmount += p.amount;
     campaignsSet.add(p.campaignId);
 
-    // 🔥 get campaign info
-    fetch("http://localhost:3000/campaigns/" + p.campaignId)
+    
+    fetch(`${BASE_URL}/campaigns/` + p.campaignId)
       .then(res => res.json())
       .then(c => {
 
@@ -63,7 +64,7 @@ function showMyPledges(pledges) {
       });
   });
 
-  // ✅ Update summary
+ 
   document.getElementById("totalAmount").textContent =
     "$" + totalAmount;
 

@@ -1,4 +1,4 @@
-
+const BASE_URL ="http://localhost:3000";
 let campaigns = [];
 let selectedCategory = "all";
 
@@ -14,7 +14,7 @@ document.getElementById("searchInput").addEventListener("keydown", function(e) {
 });
 
 function loadCampaigns() {
-  fetch("http://localhost:3000/campaigns?isApproved=true")
+  fetch(`${BASE_URL}/campaigns?isApproved=true`)
     .then(res => res.json())
     .then(data => {
       campaigns = data;
@@ -103,7 +103,7 @@ function filterCategory(cat, btn) {
 }
 
 function applyFilters() {
-  const searchTerm = document.getElementById("searchInput").value.toLowerCase(); // normalize
+  const searchTerm = document.getElementById("searchInput").value.toLowerCase();
   var result = [];
 
   for (var i = 0; i < campaigns.length; i++) {

@@ -1,3 +1,5 @@
+const BASE_URL ="http://localhost:3000";
+
 window.onload = function () {
   setupNavbar();
 };
@@ -31,7 +33,7 @@ function doSignup() {
     errorBox.style.display = "block";
     return;
   }
-  fetch(`http://localhost:3000/users?email=${email}`)
+  fetch(`${BASE_URL}/users?email=${email}`)
     .then(res => res.json())
     .then(existingUsers => {
       if (existingUsers.length > 0) {
@@ -51,7 +53,7 @@ function doSignup() {
         isActive: true
       };
 
-      fetch("http://localhost:3000/users", {
+      fetch(`${BASE_URL}/users`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(newUser)
@@ -99,8 +101,8 @@ function setupNavbar() {
     `;
 
     navActions.innerHTML = `
-      <a href="./login/index.html" class="btn-login">Log In</a>
-      <a href="./signup/index.html" class="btn-signup">Sign Up</a>
+      <a href="./login.html" class="btn-login">Log In</a>
+      <a href="./signup.html" class="btn-signup">Sign Up</a>
     `;
   }
 

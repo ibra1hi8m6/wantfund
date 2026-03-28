@@ -1,3 +1,5 @@
+const BASE_URL ="http://localhost:3000"
+
 window.onload = function () {
 
   checkEditMode();
@@ -41,7 +43,7 @@ function setupNavbar() {
   else if (role === "admin") {
     navLinks.innerHTML = `
       <a href="home.html">Explore</a>
-      <a href="#">Admin</a>
+      <a href="admin-users.html">Admin</a>
     `;
 
     navActions.innerHTML = `
@@ -60,7 +62,7 @@ function checkEditMode() {
 
   if (!campaignId) return;
 
-  fetch("http://localhost:3000/campaigns/" + campaignId)
+  fetch(`${BASE_URL}/campaigns/` + campaignId)
     .then(res => res.json())
     .then(camp => {
 
@@ -181,7 +183,7 @@ document.getElementById("imgInput").addEventListener("change", function () {
   };
 
    if (campaignId) {
-    fetch("http://localhost:3000/campaigns/" + campaignId, {
+    fetch(`${BASE_URL}/campaigns/` + campaignId, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json"
@@ -196,7 +198,7 @@ document.getElementById("imgInput").addEventListener("change", function () {
   } 
   
   else {
-    fetch("http://localhost:3000/campaigns", {
+    fetch(`${BASE_URL}/campaigns`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json"

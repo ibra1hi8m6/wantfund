@@ -70,7 +70,6 @@ var amount = localStorage.getItem("pledgeAmount");
       }
     }
 
-    // Show toast notification
     var toast = document.getElementById("toast");
     toast.classList.add("show");
     setTimeout(function() {

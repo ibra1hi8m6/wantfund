@@ -1,3 +1,4 @@
+const BASE_URL ="http://localhost:3000"
 window.onload = function () {
   setupNavbar();
 
@@ -26,7 +27,7 @@ function doLogin() {
 
   errorBox.style.display = "none";
 
-  fetch(`http://localhost:3000/users?email=${email}`)
+  fetch(`${BASE_URL}/users?email=${email}`)
     .then(res => res.json())
     .then(users => {
 
@@ -121,7 +122,7 @@ function logout() {
 }
 
 function loginAsAdmin() {
-  fetch("http://localhost:3000/users?email=admin@wantfund.com")
+  fetch(`${BASE_URL}/users?email=admin@wantfund.com`)
     .then(res => res.json())
     .then(users => {
       var user = users[0];
@@ -140,7 +141,7 @@ function loginAsAdmin() {
 }
 
 function loginAsUser() {
-  fetch("http://localhost:3000/users?email=h@h.com")
+  fetch(`${BASE_URL}/users?email=h@h.com`)
     .then(res => res.json())
     .then(users => {
       var user = users[0];

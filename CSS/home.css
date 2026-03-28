@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'DM Sans', sans-serif;
 }
 
 nav {
@@ -23,7 +24,6 @@ nav {
   text-decoration: none;
   color: #111d13;
   font-size: 18px;
-  font-weight: 600;
 }
 
 .logo .heart {
@@ -63,7 +63,6 @@ nav {
   cursor: pointer;
   font-size: 15px;
   color: #111d13;
-  font-family: 'DM Sans', sans-serif;
   text-decoration: none;
 }
 
@@ -79,7 +78,6 @@ nav {
   border-radius: 8px;
   font-size: 14px;
   cursor: pointer;
-  font-family: 'DM Sans', sans-serif;
   text-decoration: none;
 }
 
@@ -130,7 +128,6 @@ nav {
   border: none;
   outline: none;
   padding: 11px 0;
-  font-family: 'DM Sans', sans-serif;
   font-size: 14px;
   background: transparent;
   color: #111d13;
@@ -151,7 +148,6 @@ nav {
   color: #6b7c6e;
   font-size: 13px;
   cursor: pointer;
-  font-family: 'DM Sans', sans-serif;
 }
 
 .pill:hover,
@@ -204,8 +200,6 @@ nav {
 
 .card-img-wrap {
   position: relative;
-  aspect-ratio: 16/9;
-  overflow: hidden;
 }
 
 .card-img-wrap img {
@@ -222,7 +216,6 @@ nav {
   padding: 3px 10px;
   border-radius: 20px;
   font-size: 12px;
-  font-weight: 500;
 }
 
 .card-body {
@@ -231,7 +224,6 @@ nav {
 
 .card-title {
   font-size: 17px;
-  font-weight: 600;
   margin-bottom: 4px;
 }
 
@@ -262,9 +254,7 @@ nav {
   margin-bottom: 8px;
 }
 
-.card-numbers .amount {
-  font-weight: 600;
-}
+
 
 .card-numbers .pct {
   color: #6b7c6e;
@@ -289,12 +279,9 @@ nav {
     font-size: 36px;
   }
 
-  
-
-
   .cards-grid {
     grid-template-columns: 1fr;
-    
+
   }
 
   .homeSearch {

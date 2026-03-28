@@ -1,3 +1,4 @@
+const BASE_URL ="http://localhost:3000";
 window.onload = function () {
   loadMyCampaigns();
   setupNavbar();
@@ -63,7 +64,7 @@ function loadMyCampaigns() {
     return;
   }
 
-  fetch("http://localhost:3000/campaigns?creatorId=" + userId)
+  fetch(`${BASE_URL}/campaigns?creatorId=` + userId)
     .then(res => res.json())
     .then(data => {
       showMyCampaigns(data);
@@ -87,7 +88,7 @@ function loadMyCampaigns() {
     let c = list[i];
 
  
-    fetch("http://localhost:3000/pledges?campaignId=" + c.id)
+    fetch(`${BASE_URL}/pledges?campaignId=` + c.id)
       .then(res => res.json())
       .then(pledges => {
 
@@ -140,7 +141,7 @@ function getImageSrc(img) {
     return img;
   }
 
-  // Otherwise assume it's a normal URL
+
   return img;
 }
     function viewCamp(id) {

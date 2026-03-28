@@ -1,3 +1,4 @@
+const BASE_URL ="http://localhost:3000"
 var users = [];
 var currentUserId = localStorage.getItem("userId"); 
 
@@ -6,7 +7,7 @@ window.onload = function () {
 };
 
 function loadUsers() {
-  fetch("http://localhost:3000/users")
+  fetch(`${BASE_URL}/users`)
     .then(res => res.json())
     .then(data => {
       users = data;
@@ -64,7 +65,7 @@ function loadUsers() {
     function toggleBan(userId) {
   var user = users.find(u => u.id == userId);
 
-  fetch("http://localhost:3000/users/" + userId, {
+  fetch(`${BASE_URL}/users/` + userId, {
     method: "PATCH",
     headers: {
       "Content-Type": "application/json"

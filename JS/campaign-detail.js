@@ -1,3 +1,4 @@
+const BASE_URL = "http://localhost:3000"
 window.onload = function () {
   setupNavbar();
 };
@@ -6,25 +7,25 @@ window.onload = function () {
 let campId = localStorage.getItem("selectedCampaignId");
 
 
-fetch("http://localhost:3000/campaigns/" + campId)
+fetch(`${BASE_URL}/campaigns/` + campId)
   .then(function (res) {
     return res.json();
   })
   .then(function (camp) {
 
-     fetch("http://localhost:3000/pledges?campaignId=" + campId)
+    fetch(`${BASE_URL}/pledges?campaignId=` + campId)
       .then(function (res) {
-    return res.json();
-  })
+        return res.json();
+      })
       .then(function (pledges) {
 
-        
+
         var pledged = 0;
         for (var i = 0; i < pledges.length; i++) {
           pledged += pledges[i].amount;
         }
 
-        
+
         var pct = Math.floor((pledged / camp.goal) * 100);
 
         var today = new Date();
@@ -34,13 +35,13 @@ fetch("http://localhost:3000/campaigns/" + campId)
           Math.ceil((deadline - today) / (1000 * 60 * 60 * 24))
         );
 
-fetch("http://localhost:3000/users/" + camp.creatorId)
+        fetch(`${BASE_URL}/users/` + camp.creatorId)
           .then(res => res.json())
           .then(function (user) {
 
             var fullName = user.firstname + " " + user.lastname;
 
-            
+
             document.getElementById("campImg").src = getImageSrc(camp.image);
             document.getElementById("campTitle").textContent = camp.title;
             document.getElementById("campDesc").textContent = camp.description;
@@ -77,10 +78,10 @@ function getImageSrc(img) {
     return img;
   }
 
-  
+
   return img;
 }
-  document.getElementById("supportBtn").onclick = function () {
+document.getElementById("supportBtn").onclick = function () {
   var role = localStorage.getItem("userRole");
 
   if (!role) {
@@ -89,7 +90,7 @@ function getImageSrc(img) {
     window.location.href = "./payment.html";
   }
 };
-  function setupNavbar() {
+function setupNavbar() {
   var role = localStorage.getItem("userRole");
 
   var navLinks = document.querySelector(".nav-links");
@@ -98,7 +99,7 @@ function getImageSrc(img) {
   navLinks.innerHTML = "";
   navActions.innerHTML = "";
 
- 
+
   if (!role) {
     navLinks.innerHTML = `
       <a href="home.html">Explore</a>
@@ -123,11 +124,11 @@ function getImageSrc(img) {
     `;
   }
 
- 
+
   else if (role === "admin") {
     navLinks.innerHTML = `
       <a href="home.html">Explore</a>
-      <a href="#">Admin</a>
+      <a href="admin-users.html">Admin</a>
     `;
 
     navActions.innerHTML = `

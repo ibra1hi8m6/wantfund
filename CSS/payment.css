@@ -2,6 +2,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: 'DM Sans', sans-serif;
 }
 
 nav {
@@ -23,7 +24,6 @@ nav {
   text-decoration: none;
   color: #111d13;
   font-size: 18px;
-  font-weight: 600;
 }
 
 .logo .heart {
@@ -63,7 +63,6 @@ nav {
   cursor: pointer;
   font-size: 15px;
   color: #111d13;
-  font-family: 'DM Sans', sans-serif;
   text-decoration: none;
 }
 
@@ -79,7 +78,6 @@ nav {
   border-radius: 8px;
   font-size: 14px;
   cursor: pointer;
-  font-family: 'DM Sans', sans-serif;
   text-decoration: none;
 }
 
@@ -90,7 +88,7 @@ nav {
 
 
 
-/* BACK */
+
 .back-link {
   display: inline-flex;
   align-items: center;
@@ -105,7 +103,7 @@ nav {
   color: #1a8a4a;
 }
 
-/* LAYOUT */
+
 .page-wrap {
   max-width: 1000px;
   margin: 0 auto;
@@ -115,7 +113,7 @@ nav {
   gap: 28px;
 }
 
-/* PAYMENT CARD */
+
 .payment-card {
   background: white;
   border-radius: 12px;
@@ -134,7 +132,7 @@ nav {
   margin-bottom: 28px;
 }
 
-/* FORM */
+
 .form-group {
   margin-bottom: 16px;
 }
@@ -162,7 +160,7 @@ nav {
   background-color: white;
 }
 
-/* PRESET AMOUNT BUTTONS */
+
 .preset-row {
   display: flex;
   gap: 8px;
@@ -176,7 +174,6 @@ nav {
   background: white;
   font-size: 14px;
   cursor: pointer;
-  font-family: 'DM Sans', sans-serif;
 }
 
 .preset-btn:hover,
@@ -186,7 +183,7 @@ nav {
   color: white;
 }
 
-/* PAYMENT METHOD */
+
 .method-option {
   display: flex;
   align-items: center;
@@ -203,14 +200,13 @@ nav {
   accent-color: #1a8a4a;
 }
 
-/* TWO COLS FOR CARD FIELDS */
 .two-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 12px;
 }
 
-/* SECURE NOTE */
+
 .secure-note {
   background-color: #eff6ff;
   border-radius: 8px;
@@ -237,7 +233,6 @@ nav {
   background-color: #156639;
 }
 
-/* ORDER SUMMARY */
 .order-card {
   background: white;
   border-radius: 12px;
@@ -259,7 +254,6 @@ nav {
 
 .order-camp {
   font-size: 15px;
-  font-weight: 600;
 }
 
 .order-pledge-val {
@@ -282,9 +276,7 @@ nav {
   margin-bottom: 8px;
 }
 
-.order-total {
-  font-weight: 600;
-}
+
 
 .order-total-val {
   color: #1a8a4a;
@@ -305,20 +297,19 @@ nav {
 
 @media (max-width: 768px) {
 
-  /* PAGE LAYOUT */
+
   .page-wrap {
     grid-template-columns: 1fr;
     padding: 16px;
     gap: 16px;
   }
 
-  /* CARDS */
+ 
   .payment-card,
   .order-card {
     padding: 20px;
   }
 
-  /* STACK ORDER CARD BELOW */
   .order-card {
     order: 2;
   }
@@ -327,7 +318,7 @@ nav {
     order: 1;
   }
 
-  /* TEXT SIZES */
+  
   .payment-card h2 {
     font-size: 22px;
   }
@@ -336,7 +327,7 @@ nav {
     font-size: 24px;
   }
 
-  /* PRESET BUTTONS WRAP */
+
   .preset-row {
     flex-wrap: wrap;
   }
@@ -346,18 +337,16 @@ nav {
     text-align: center;
   }
 
-  /* FORM INPUTS */
+
   .form-group input {
     font-size: 16px;
-    /* better for mobile typing */
   }
 
-  /* TWO COL → ONE COL */
+ 
   .two-col {
     grid-template-columns: 1fr;
   }
 
-  /* BACK LINK */
   .back-link {
     margin: 16px;
     font-size: 13px;

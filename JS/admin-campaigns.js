@@ -4,29 +4,19 @@ var searchText = "";
 var statusFilter = "all";
 var deleteId = null;
 
+const BASE_URL ="http://localhost:3000"
+   
+
+
 window.onload = function () {
   loadAllData();
 };
 
-function loadAllData() {
-  Promise.all([
-    fetch("http://localhost:3000/campaigns").then(res => res.json()),
-    fetch("http://localhost:3000/users").then(res => res.json())
-  ])
-  .then(([campData, userData]) => {
-    campaigns = campData;
-    users = userData;
-    applyFilters();
-  });
-}
-window.onload = function () {
-  loadAllData();
-};
 
 function loadAllData() {
   Promise.all([
-    fetch("http://localhost:3000/campaigns").then(res => res.json()),
-    fetch("http://localhost:3000/users").then(res => res.json())
+    fetch(`${BASE_URL}/campaigns`).then(res => res.json()),
+    fetch(`${BASE_URL}/users`).then(res => res.json())
   ])
   .then(([campData, userData]) => {
     campaigns = campData;
@@ -76,12 +66,12 @@ function showCampaigns(list) {
       '<div class="action-btns">' +
 
 
-      '<button class="' + (c.isApproved ? "btn-unapprove" : "btn-approve") + '" onclick="toggleApprove(\'' + c.id + '\')">' +
+      '<button  class="' + (c.isApproved ? "btn-unapprove" : "btn-approve") + '" onclick="toggleApprove(\'' + c.id + '\')">' +
       (c.isApproved ? " Unapprove" : " Approve") +
       '</button>' +
 
 
-      '<button class="btn-icon" onclick="askDelete(\'' + c.id + '\')">🗑</button>' +
+      '<button  class="btn-icon" onclick="askDelete(\'' + c.id + '\')">🗑</button>' +
 
       '</div>' +
       '</td>';
@@ -92,9 +82,10 @@ function showCampaigns(list) {
   updateStats();
 }
 function toggleApprove(id) {
+  
   var camp = campaigns.find(c => c.id == id);
 
-  fetch("http://localhost:3000/campaigns/" + id, {
+  fetch(`${BASE_URL}/campaigns/` + id, {
     method: "PATCH",
     headers: {
       "Content-Type": "application/json"
@@ -105,7 +96,7 @@ function toggleApprove(id) {
   })
     .then(() => {
       showToast(camp.isApproved ? "Campaign unapproved." : "Campaign approved.");
-      loadCampaigns();
+      loadAllData();
     });
 }
 
@@ -148,20 +139,22 @@ function askDelete(id) {
   deleteId = id;
   document.getElementById("deleteModal").classList.add("open");
 }
-
+document.getElementById("deleteModal").onclick = function (e) {
+  if (e.target === this) closeModal();
+};
 function closeModal() {
   document.getElementById("deleteModal").classList.remove("open");
   deleteId = null;
 }
 
 function confirmDelete() {
-  fetch("http://localhost:3000/campaigns/" + deleteId, {
+  fetch(`${BASE_URL}/campaigns/` + deleteId, {
     method: "DELETE"
   })
     .then(() => {
       closeModal();
       showToast("Campaign deleted.");
-      loadCampaigns();
+      loadAllData();
     });
 }
 
@@ -186,10 +179,8 @@ function showToast(message) {
   setTimeout(function () { toast.classList.remove("show"); }, 3000);
 }
 
-// Close modal when clicking outside it
-document.getElementById("deleteModal").onclick = function (e) {
-  if (e.target === this) closeModal();
-};
+
+
 
 function logout() {
   localStorage.clear();
